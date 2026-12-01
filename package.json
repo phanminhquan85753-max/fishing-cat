@@ -26,7 +26,7 @@
       "target": [
         "nsis"
       ],
-      "icon": "build/icon.ico"
+      "icon": "icon.ico"
     },
     "nsis": {
       "oneClick": false,
@@ -34,7 +34,7 @@
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true
     },
-    "icon": "build/icon.ico",
+    "icon": "icon.ico",
     "artifactName": "FishingCat-Setup-${version}.${ext}"
   },
   "author": "qiu"

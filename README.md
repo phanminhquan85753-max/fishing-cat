@@ -25,7 +25,7 @@ npm install
 npm run dist
 ```
 
-产物为 `release/FishingCat-Setup-<版本>.exe`（NSIS 安装包），应用图标取自 `build/icon.ico`。
+产物为 `release/FishingCat-Setup-<版本>.exe`（NSIS 安装包），应用图标取自 `icon.ico`。
 
 在 Linux 上交叉打包 Windows 安装包需先安装 wine（`wine64` + `wine32`，并启用 i386 架构），建议设置镜像加速：
 
